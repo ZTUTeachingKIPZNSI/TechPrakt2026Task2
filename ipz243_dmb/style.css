@@ -18,3 +18,6 @@ div{
     align-items: center;
     padding: 1rem;
 }
+body {
+    background-color: lightblue;
+}
