@@ -39,6 +39,7 @@ main {
     border-radius: 8px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 4px solid #667eea;
 }
 
 .news-card:hover {
@@ -47,7 +48,7 @@ main {
 }
 
 .news-card h2 {
-    color: #333;
+    color: #667eea;
     font-size: 1.3em;
     margin-bottom: 10px;
 }
