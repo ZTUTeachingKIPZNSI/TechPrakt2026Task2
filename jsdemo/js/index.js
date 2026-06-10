@@ -1,3 +1,4 @@
+// Change by Zagorovskyi Denys
 
 class User {
     #login;
