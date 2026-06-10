@@ -1,10 +1,21 @@
 div.user {
-    border:1px solid black;
-    padding:10px;
+    border: 5px solid black;
+    padding: 15px;
+    font-size: 21px;
+    font-weight: 700;
 }
 div.user div {
+    font-size: 35px;
     cursor: pointer;
+    background: #29817e;
+    border: 1px double #4eefea;
+}
+
+div.user p {
+    cursor: pointer;
+    background: #f8d806;
+    border: 1px double #ff0000;
 }
 div.user.selected {
-    background-color: greenyellow;
+    background-color: rgb(228, 78, 193);
 }
