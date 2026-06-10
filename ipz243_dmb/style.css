@@ -12,3 +12,9 @@ p {
     color: #333333;
     text-indent: 20px;
 }
+div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
