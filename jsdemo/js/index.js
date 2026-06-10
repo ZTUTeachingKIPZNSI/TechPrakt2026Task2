@@ -19,6 +19,10 @@ class User {
     display() {
         console.log(this.#login);
     }
+
+    getInfo() {
+        return `Login: ${this.#login}`;
+    }
 }
 
 class Admin extends User {
@@ -30,6 +34,8 @@ class Admin extends User {
     }
 }
 const user = new User('admin', '123456');
+
+console.log(user.getInfo());
 
 let panelParams = {
     //width : 300,
