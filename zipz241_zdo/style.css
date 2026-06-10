@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f4f8;
+  color: #222;
+}
+
+.header {
+  padding: 35px 20px;
+  text-align: center;
+  background: #1f2937;
+  color: white;
+}
+
+.header h1 {
+  margin: 0 0 10px;
+  font-size: 36px;
+}
+
+.header p {
+  margin: 0;
+  font-size: 18px;
+}
+
+.news {
+  width: 900px;
+  margin: 30px auto;
+}
+
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: #1f2937;
+  color: white;
+}
