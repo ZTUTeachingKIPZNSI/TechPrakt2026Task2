@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; background-color: lightblue; color: #333; }
+header { background: #d32f2f; color: white; padding: 10px 20px; text-align: center; }
+.news-item { background: white; margin: 20px; padding: 15px; border-radius: 5px; }
+.news-item img { max-width: 100%; height: auto; border-radius: 5px; }
