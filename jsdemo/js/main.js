@@ -47,6 +47,7 @@ class UserPanels {
         this.#userArray = userArray;
         this.initializeStateArray();
         this.#build();
+        console.log('UserPanels готовий');
     }
     initializeStateArray() {
         this.#stateArray = new Array(this.#userArray.length);
