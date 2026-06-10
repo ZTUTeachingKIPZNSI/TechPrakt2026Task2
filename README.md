@@ -6,3 +6,5 @@
 
 * Шуляківський Юрій Сергійович, група ІПЗк-25-1
 
+Email: ipzk251_shyus@student.ztu.edu.ua
+
