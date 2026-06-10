@@ -18,3 +18,23 @@ header {
     margin: 20px auto;
     padding: 0 15px;
 }
+
+.news-item {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.news-item h2 {
+    margin-top: 0;
+    color: #e74c3c;
+}
+
+.news-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
