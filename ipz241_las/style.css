@@ -1,0 +1,33 @@
+body {
+    background: #d2faff;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background: #4e7880;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+.news {
+    background: white;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border-radius: 8px;
+}
+.news img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: #4e7880;
+    color: white;
+}
