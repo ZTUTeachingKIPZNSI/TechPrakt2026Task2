@@ -1,27 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
-    <script defer src="js/main.js"></script>
-    <script defer src="js/index.js"></script>
-    <link rel="stylesheet" href="style.css" />
     <meta charset="UTF-8">
-    <title>Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новини Університету</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="panel" id="one">
-        <div class="header">
-            <div class="title">Title</div>
-        </div>
-    </div>
-    <div class="panel">
-        <div class="header">
-            <div class="title">Title</div>
-        </div>
-    </div>
-    <div class="panel">
-        <div class="header">
-            <div class="title">Title</div>
-        </div>
-    </div>
+    <header>
+        <h1>Головні новини кафедри</h1>
+    </header>
+    
+    <main class="news-container">
+        <article class="news-card">
+            <img src="images/news1.jpg" alt="Новина 1">
+            <div class="news-content">
+                <h2>Студенти розробили новий стартап</h2>
+                <p>Команда першокурсників презентувала інноваційний додаток для трекінгу завдань на захисті лабораторних робіт.</p>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <img src="images/news2.jpg" alt="Новина 2">
+            <div class="news-content">
+                <h2>Перемога у хакатоні</h2>
+                <p>Наші студенти зайняли перше місце на всеукраїнському змаганні з програмування, створивши найкращий ШІ-проєкт.</p>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <img src="images/news3.jpg" alt="Новина 3">
+            <div class="news-content">
+                <h2>Оновлення лабораторій</h2>
+                <p>Кафедра отримала нове сучасне обладнання для проведення практичних занять із сучасної веброзробки.</p>
+            </div>
+        </article>
+    </main>
 </body>
 </html>
