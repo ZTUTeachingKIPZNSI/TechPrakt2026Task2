@@ -20,8 +20,21 @@ article{
     background:white;
     margin-bottom:20px;
     padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.15);
 }
 
-img{
-    width:860px;
+article img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+h2{
+    color:#2c3e50;
+}
+
+p{
+    line-height:1.6;
 }
