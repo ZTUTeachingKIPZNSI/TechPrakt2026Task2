@@ -29,14 +29,13 @@ body {
 
 .news-card {
   background: #fff;
-  border-radius: 8px;
   overflow: hidden;
   display: flex;
 }
 
 .news-card img {
   width: 200px;
-  height: 150px;
+  height: 170px;
   object-fit: cover;
 }
 
