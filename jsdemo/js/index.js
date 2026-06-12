@@ -14,7 +14,6 @@ class User {
     testPassword(password) {
         return this.#password === password;
     }
-
     display() {
         console.log(this.#login);
     }
