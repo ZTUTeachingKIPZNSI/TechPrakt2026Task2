@@ -6,12 +6,12 @@ let arr = [
     },
     {
         "name": "Serhii",
-        "age": 19,
+        "age": 22,
         "title": "description"
     },
     {
         "name": "Serhii",
-        "age": 19,
+        "age": 21,
         "title": "description"
     }, {
         "name": "Serhii",
@@ -19,11 +19,11 @@ let arr = [
         "title": "description"
     }, {
         "name": "Serhii",
-        "age": 19,
+        "age": 17,
         "title": "description"
     },{
         "name": "Serhii",
-        "age": 19,
+        "age": 23,
         "title": "description"
     },{
         "name": "Serhii",
