@@ -12,8 +12,9 @@ header {
 }
 
 header h1 {
-    color: #0056b3;
+    color: #4a154b; 
 } 
+
 #news-container {
     max-width: 800px;
     margin: 0 auto;
@@ -25,6 +26,12 @@ header h1 {
     margin-bottom: 25px;
     border-radius: 8px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+}
+
+.news-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
 }
 
 .news-img {
@@ -36,6 +43,6 @@ header h1 {
 }
 
 .date {
-    color: #888;
+    color: #555;
     font-size: 14px;
 }
