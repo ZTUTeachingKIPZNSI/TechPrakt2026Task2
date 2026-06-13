@@ -6,6 +6,12 @@ body{font-family:Inter, Roboto, Arial, sans-serif;margin:0;color:#123;line-heigh
 .site-header h1{margin:0;font-size:28px;color:var(--accent)}
 .tagline{margin:6px 0 0;color:var(--muted)}
 
+/* Typography polish */
+body{font-size:16px}
+.news-title{letter-spacing:0.2px}
+.read-more:hover{opacity:0.95;transform:translateY(-2px)}
+.read-more{transition:transform 160ms ease,opacity 160ms ease}
+
 .news-list{max-width:900px;margin:28px auto;padding:0 16px;display:grid;gap:18px}
 .news-card{display:flex;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 6px 18px rgba(18,38,66,0.06)}
 .news-image{width:40%;object-fit:cover}
