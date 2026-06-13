@@ -61,3 +61,6 @@ console.log(myf.bind(user));
 console.log(user.getLogin());
 const admin = new Admin('admin', '123456', 'all');
 */
+
+const str = 'hello world';
+console.log(str);

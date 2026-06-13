@@ -1,0 +1,24 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Dependencies (якщо раптом буде npm у майбутньому)
+node_modules/
+
+# Build output (якщо з’явиться)
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+
+# Optional: ignore images cache or temporary files
+*.tmp
