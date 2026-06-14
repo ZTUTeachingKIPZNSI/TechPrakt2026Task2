@@ -1,14 +1,14 @@
 body{
     margin:0;
     font-family:Arial,sans-serif;
-    background:#f5f5f5;
+    background: #bcdef8;
 }
 
 header{
     background:#2c3e50;
     color:white;
     text-align:center;
-    padding:20px;
+    padding:25px;
 }
 
 main{
@@ -20,8 +20,8 @@ article{
     background:white;
     margin-bottom:20px;
     padding:20px;
-    border-radius:10px;
-    box-shadow:0 2px 8px rgba(0,0,0,0.15);
+    border-radius:40px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.15);
 }
 
 article img{
@@ -32,7 +32,7 @@ article img{
 }
 
 h2{
-    color:#2c3e50;
+    color: #0f2f51;
 }
 
 p{
