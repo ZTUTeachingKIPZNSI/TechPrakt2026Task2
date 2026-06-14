@@ -30,3 +30,23 @@ img {
     width: 100%;
     object-fit: cover;
 }
+
+.news-card h2 {
+    font-size: 1.4rem;
+    color: #333;
+    margin: 10px 0;
+}
+
+.news-card p {
+    color: #666;
+    line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    .news-card h2 {
+        font-size: 1.2rem;
+    }
+}
