@@ -19,16 +19,18 @@ header {
 }
 
 .news-card {
-    background: white;
-    border-radius: 8px;
+    background: whitesmoke;
+    border-radius: 20px;
     overflow: hidden;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     padding: 15px;
+    border: 2px solid #dfdfdf;
 }
 
 img {
     width: 100%;
     object-fit: cover;
+    border-radius: 16px;
 }
 
 .news-card h2 {
