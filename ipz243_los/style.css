@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f9f9f9;
+}
+
+h1 {
+    text-align: center;
+}
+
+article {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+}
+
+article img {
+    display: block;
+    margin-bottom: 10px;
+}
+.news-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+@media (min-width: 1062px) {
+    .news-container {
+        grid-template-columns: 1fr 1fr; /* дві колонки */
+    }
+}
+
+@media (min-width: 1568px) {
+    .news-container{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}

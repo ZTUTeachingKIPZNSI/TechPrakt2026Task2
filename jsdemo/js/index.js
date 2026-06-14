@@ -1,5 +1,6 @@
 
-class User {
+class User {// Added by Olha for TechPrakt2026Task2
+
     #login;
     #password;
 
