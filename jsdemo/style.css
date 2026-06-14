@@ -8,3 +8,9 @@ div.user div {
 div.user.selected {
     background-color: greenyellow;
 }
+.btn {
+    margin-left: 10px;
+    width: 100px;
+    height: 30px;
+    border: 1px solid black;
+}

@@ -1,4 +1,3 @@
-
 class User {
     #login;
     #password;
@@ -8,8 +7,7 @@ class User {
         this.#password = password;
     }
 
-    getLogin() {
-        console.log(this);
+    get login() {
         return this.#login;
     }
 
@@ -28,36 +26,34 @@ class Admin extends User {
         super(login, password);
         this.#role = role;
     }
+
+    get role() {
+        return this.#role;
+    }
 }
+
 const user = new User('admin', '123456');
 
 let panelParams = {
-    //width : 300,
-    title : 'Title',
-    height : 200,
-    age : 30
+    title: 'Title',
+    height: 200,
+    age: 30
 };
 
-let {title, height} = panelParams;
-let [id, title, count, price] = [1, 'title', 10, 10,5];
+let { title, height } = panelParams;
+
+let [id, itemTitle, count, price] = [1, 'title', 10, 10.5];
+
 let x = 1;
 let y = 2;
 [x, y] = [y, x];
 
-
-
 function func2(a, b, c) {
-    console.log(a);
-    console.log(b);
-    console.log(c);
+    console.log(`func2 values: ${a}, ${b}, ${c}`);
 }
-/*let arr2 = [1,2,3,4,5];
-func2(...arr2);*/
 
-/*
-let myf = user.getLogin;
-console.log(myf.bind(user));
+let arr2 = [1, 2, 3]; 
+func2(...arr2);
 
-console.log(user.getLogin());
-const admin = new Admin('admin', '123456', 'all');
-*/
+const admin = new Admin('super_admin', 'qwerty', 'all');
+console.log(`Admin login: ${admin.login}, Role: ${admin.role}`);
