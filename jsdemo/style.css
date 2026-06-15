@@ -5,6 +5,9 @@ div.user {
 div.user div {
     cursor: pointer;
 }
-div.user.selected {
+div.user.selected-green {
     background-color: greenyellow;
+}
+div.user.selected-red {
+    background-color: red;
 }
