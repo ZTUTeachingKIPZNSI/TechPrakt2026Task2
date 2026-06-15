@@ -44,16 +44,19 @@ main {
 .card h2 {
     font-size: 20px;
     color: #3b82c4;
+    margin: 15px 15px 5px 15px;
 }
 
 .card .date {
     color: #888;
     font-size: 13px;
+    margin: 0 15px;
 }
 
 .card .text {
     font-size: 15px;
     line-height: 1.5;
+    margin: 10px 15px 18px 15px;
 }
 
 /* футер */
