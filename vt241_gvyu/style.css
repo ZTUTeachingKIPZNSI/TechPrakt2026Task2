@@ -64,5 +64,11 @@ footer {
     background-color: #333;
     color: #fff;
     text-align: center;
-    padding: 15px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
 }
