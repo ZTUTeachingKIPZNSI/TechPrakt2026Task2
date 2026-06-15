@@ -7,7 +7,7 @@ body{font-family:Inter, Roboto, Arial, sans-serif;margin:0;color:#123;line-heigh
 .tagline{margin:6px 0 0;color:var(--muted)}
 
 /* Typography polish */
-body{font-size:16px}
+body{font-size:20px}
 .news-title{letter-spacing:0.2px}
 .read-more:hover{opacity:0.95;transform:translateY(-2px)}
 .read-more{transition:transform 160ms ease,opacity 160ms ease}
@@ -18,7 +18,7 @@ body{font-size:16px}
 .news-content{padding:16px;display:flex;flex-direction:column;justify-content:space-between}
 .news-title{margin:0 0 8px;font-size:20px;color:var(--accent)}
 .news-text{margin:0 0 12px;color:#334c5e}
-.read-more{align-self:flex-start;padding:8px 12px;border-radius:6px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.read-more{align-self:flex-start;padding:10px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
 
 .news-date{font-size:13px;color:var(--muted);margin-bottom:8px;display:block}
 .news-card:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(18,38,66,0.10)}
