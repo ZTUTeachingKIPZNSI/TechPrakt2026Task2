@@ -1,4 +1,3 @@
-
 class User {
     #login;
     #password;
@@ -13,9 +12,18 @@ class User {
         return this.#login;
     }
 
+    getMaskedLogin() {
+        if (this.#login.length <= 2) {
+            return this.#login;
+        }
+
+        return this.#login[0] + '*'.repeat(this.#login.length - 2) + this.#login[this.#login.length - 1];
+    }
+
     testPassword(password) {
         return this.#password === password;
     }
+
     display() {
         console.log(this.#login);
     }
@@ -31,6 +39,9 @@ class Admin extends User {
 }
 const user = new User('admin', '123456');
 
+console.log('Current user login:', user.getLogin());
+console.log('Masked user login:', user.getMaskedLogin());
+
 let panelParams = {
     //width : 300,
     title : 'Title',
@@ -39,12 +50,10 @@ let panelParams = {
 };
 
 let {title, height} = panelParams;
-let [id, title, count, price] = [1, 'title', 10, 10,5];
+let [id, title2, count, price] = [1, 'title', 10, 10.5];
 let x = 1;
 let y = 2;
 [x, y] = [y, x];
-
-
 
 function func2(a, b, c) {
     console.log(a);
