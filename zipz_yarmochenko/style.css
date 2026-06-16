@@ -8,3 +8,31 @@ header h1 {
     text-align: center;
     color: #2c3e50;
 }
+.news-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.news-card {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+.news-card img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px;
+    border-radius: 8px;
+    max-height: 300px; /* щоб Губка Боб не був гігантським */
+    object-fit: cover;
+}
+.news-card h2 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+.news-card p {
+    color: #7f8c8d;
+    line-height: 1.6;
+}
