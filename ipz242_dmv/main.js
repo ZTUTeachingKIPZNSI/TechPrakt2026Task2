@@ -67,6 +67,13 @@ function createSearch() {
     btn.addEventListener('click', () => {
       window.scrollTo({ top: 0, behavior: 'smooth' })
     })
+
+    // темна тема
+    const darkBtn = document.getElementById('darkToggle')
+    darkBtn.addEventListener('click', () => {
+        document.body.classList.toggle('dark')
+        darkBtn.textContent = document.body.classList.contains('dark') ? '☀️ Світла тема' : '🌙 Темна тема'
+    })
   }
   
   // ===== ЗАПУСК =====

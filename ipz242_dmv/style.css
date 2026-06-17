@@ -263,3 +263,58 @@
   .scroll-top:hover {
     background: #1a1a2e;
   }
+
+  /* ===== ТЕМНА ТЕМА ===== */
+body.dark {
+    background: #0f0f1a;
+    color: #eee;
+  }
+  
+  body.dark .card {
+    background: #1a1a2e;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  }
+  
+  body.dark .card__body h2 {
+    color: #fff;
+  }
+  
+  body.dark .card__body p {
+    color: #aaa;
+  }
+  
+  body.dark .card--hero .card__body {
+    background: #1a1a2e;
+  }
+  
+  body.dark .search-bar input {
+    background: #1a1a2e;
+    color: #eee;
+    border-color: #444;
+  }
+  
+  body.dark .filter-btn {
+    background: #1a1a2e;
+    color: #eee;
+    border-color: #444;
+  }
+  
+  body.dark .section-title {
+    color: #fff;
+  }
+
+  .dark-toggle {
+    background: transparent;
+    border: 2px solid #aaa;
+    color: #aaa;
+    padding: 6px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s;
+  }
+  
+  .dark-toggle:hover {
+    border-color: #fff;
+    color: #fff;
+  }
