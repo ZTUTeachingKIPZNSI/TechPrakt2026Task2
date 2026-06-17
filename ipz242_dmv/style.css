@@ -6,13 +6,13 @@
   
   body {
     font-family: 'Segoe UI', Arial, sans-serif;
-    background: #f0f2f5;
+    background: #e8f4fd;
     color: #222;
   }
   
   /* ===== HEADER ===== */
   .site-header {
-    background: #1a1a2e;
+    background: #0d3b6e;
     padding: 16px 0;
     position: sticky;
     top: 0;
@@ -95,7 +95,7 @@
     color: #1a1a2e;
     margin-bottom: 20px;
     padding-bottom: 8px;
-    border-bottom: 3px solid #e63946;
+    border-bottom: 3px solid #1a73e8;
     display: inline-block;
   }
   
