@@ -102,3 +102,5 @@ class UserPanels {
     }
 }
 let userPanels = new UserPanels(arr);
+
+// Виконала: Дзядзін Марина, ІПЗ-24-2
