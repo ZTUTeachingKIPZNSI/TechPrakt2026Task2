@@ -1,1 +1,44 @@
+:root {
+    --navy:   #1a2540;
+    --gold:   #f5a623;
+    --white:  #ffffff;
+    --bg:     #f2f4f7;
+    --text:   #2c3347;
+    --muted:  #6b7280;
+    --border: #dde1ea;
 
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body:    'Inter', system-ui, sans-serif;
+
+    --radius: 4px;
+    --shadow: 0 2px 12px rgba(26,37,64,0.08);
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: var(--font-body);
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
