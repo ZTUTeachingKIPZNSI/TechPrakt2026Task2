@@ -1,0 +1,320 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #e8f4fd;
+    color: #222;
+  }
+  
+  /* ===== HEADER ===== */
+  .site-header {
+    background: #0d3b6e;
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  }
+  
+  .header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+  
+  nav a {
+    color: #ccc;
+    text-decoration: none;
+    margin-left: 24px;
+    font-size: 15px;
+    transition: color 0.2s;
+  }
+  
+  nav a:hover {
+    color: #fff;
+  }
+  
+  /* ===== CONTAINER ===== */
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px;
+  }
+  
+  /* ===== HERO CARD ===== */
+  .card--hero {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 40px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  }
+  
+  .card--hero img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+  }
+  
+  .card--hero .card__body {
+    padding: 28px;
+    background: white;
+  }
+  
+  .card--hero h2 {
+    font-size: 26px;
+    margin: 10px 0 12px;
+    color: #1a1a2e;
+  }
+  
+  .card--hero p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.7;
+  }
+  
+  /* ===== SECTION TITLE ===== */
+  .section-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1a1a2e;
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    border-bottom: 3px solid #1a73e8;
+    display: inline-block;
+  }
+  
+  /* ===== NEWS GRID ===== */
+  .news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  
+  /* ===== CARD ===== */
+  .card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  }
+  
+  .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+  
+  .card__body {
+    padding: 18px;
+  }
+  
+  .card__body h2 {
+    font-size: 17px;
+    margin: 10px 0 8px;
+    color: #1a1a2e;
+    line-height: 1.4;
+  }
+  
+  .card__body p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 12px;
+  }
+  
+  /* ===== META ===== */
+  .card__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 12px;
+    color: #999;
+    margin-top: 10px;
+  }
+  
+  /* ===== TAGS ===== */
+  .tag {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  
+  .tag--red    { background: #ffe0e0; color: #e63946; }
+  .tag--blue   { background: #e0eeff; color: #1a73e8; }
+  .tag--green  { background: #e0f5e9; color: #2a9d5c; }
+  .tag--yellow { background: #fff8e0; color: #e6a817; }
+  
+  /* ===== READ MORE ===== */
+  .read-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: #1a73e8;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  
+  .read-more:hover {
+    color: #e63946;
+  }
+  
+  /* ===== FOOTER ===== */
+  .site-footer {
+    text-align: center;
+    padding: 24px;
+    background: #1a1a2e;
+    color: #aaa;
+    font-size: 14px;
+    margin-top: 40px;
+  }
+
+  /* ===== ПОШУК ===== */
+.search-bar {
+    margin-bottom: 24px;
+  }
+  
+  .search-bar input {
+    width: 100%;
+    padding: 12px 20px;
+    border: 2px solid #ddd;
+    border-radius: 30px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  
+  .search-bar input:focus {
+    border-color: #1a73e8;
+  }
+  
+  /* ===== ФІЛЬТР ===== */
+  .filter-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+  }
+  
+  .filter-btn {
+    padding: 8px 18px;
+    border: 2px solid #ddd;
+    border-radius: 20px;
+    background: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  .filter-btn:hover {
+    border-color: #1a73e8;
+    color: #1a73e8;
+  }
+  
+  .filter-btn.active {
+    background: #1a73e8;
+    border-color: #1a73e8;
+    color: white;
+  }
+  
+  /* ===== КНОПКА ВГОРУ ===== */
+  .scroll-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 44px;
+    height: 44px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    display: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: background 0.2s;
+  }
+  
+  .scroll-top:hover {
+    background: #1a1a2e;
+  }
+
+  /* ===== ТЕМНА ТЕМА ===== */
+body.dark {
+    background: #0f0f1a;
+    color: #eee;
+  }
+  
+  body.dark .card {
+    background: #1a1a2e;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  }
+  
+  body.dark .card__body h2 {
+    color: #fff;
+  }
+  
+  body.dark .card__body p {
+    color: #aaa;
+  }
+  
+  body.dark .card--hero .card__body {
+    background: #1a1a2e;
+  }
+  
+  body.dark .search-bar input {
+    background: #1a1a2e;
+    color: #eee;
+    border-color: #444;
+  }
+  
+  body.dark .filter-btn {
+    background: #1a1a2e;
+    color: #eee;
+    border-color: #444;
+  }
+  
+  body.dark .section-title {
+    color: #fff;
+  }
+
+  .dark-toggle {
+    background: transparent;
+    border: 2px solid #aaa;
+    color: #aaa;
+    padding: 6px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s;
+  }
+  
+  .dark-toggle:hover {
+    border-color: #fff;
+    color: #fff;
+  }
