@@ -1,43 +1,15 @@
 let arr = [
     {
-        "name": "Petro",
-        "age": 19,
-        "title": "description"
+        "name": "Danylo",
+        "age": 20,
+        "title": "Студент, який ці зміни і вніс."
     },
     {
         "name": "Serhii",
         "age": 19,
-        "title": "description"
+        "title": "Викладач."
     },
-    {
-        "name": "Serhii",
-        "age": 19,
-        "title": "description"
-    }, {
-        "name": "Serhii",
-        "age": 19,
-        "title": "description"
-    }, {
-        "name": "Serhii",
-        "age": 19,
-        "title": "description"
-    },{
-        "name": "Serhii",
-        "age": 19,
-        "title": "description"
-    },{
-        "name": "Serhii",
-        "age": 19,
-        "title": "description"
-    },{
-        "name": "Serhii",
-        "age": 19,
-        "title": "description"
-    },{
-        "name": "Serhii",
-        "age": 19,
-        "title": "description"
-    },
+
 ];
 
 class UserPanels {
@@ -51,7 +23,7 @@ class UserPanels {
     initializeStateArray() {
         this.#stateArray = new Array(this.#userArray.length);
         for(let i = 0; i < this.#stateArray.length; i++) {
-            this.#stateArray[i] = false;
+            this.#stateArray[i] = 0; // 0 = no highlight, 1 = green, 2 = red
         }
     }
     saveState() {
@@ -75,8 +47,10 @@ class UserPanels {
             let divTag = document.createElement('div');
             divTag.classList.add('user');
             divTag.dataset['id'] = i.toString();
-            if (this.#stateArray[i])
-                divTag.classList.add('selected');
+            if (this.#stateArray[i] === 1)
+                divTag.classList.add('selected-green');
+            else if (this.#stateArray[i] === 2)
+                divTag.classList.add('selected-red');
             for (let field in this.#userArray[i]) {
                 let val = this.#userArray[i][field];
                 let divField = document.createElement('div');
@@ -93,10 +67,16 @@ class UserPanels {
                 tag = tag.closest('.user');
                 if (tag?.classList.contains('user')) {
                     let id = tag.dataset['id'];
-                    this.#stateArray[id] =
-                        !this.#stateArray[id];
+                    // Cycle through states: 0 -> 1 (green) -> 2 (red) -> 0 (clear)
+                    this.#stateArray[id] = (this.#stateArray[id] + 1) % 3;
                     this.saveState();
-                    tag.classList.toggle('selected');
+                    // Remove all highlight classes
+                    tag.classList.remove('selected-green', 'selected-red');
+                    // Add appropriate class based on new state
+                    if (this.#stateArray[id] === 1)
+                        tag.classList.add('selected-green');
+                    else if (this.#stateArray[id] === 2)
+                        tag.classList.add('selected-red');
                 }
             });
     }
