@@ -1,6 +1,6 @@
 body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  background-color: #121212;
+  background-color: #174fa3;
   color: #e0e0e0;
   margin: 0;
   padding: 20px;
@@ -39,4 +39,9 @@ header h1 {
   color: #888888;
   display: block;
   margin-top: 10px;
+}
+
+a {
+  color: #0b386b;
+  text-decoration: none;
 }
