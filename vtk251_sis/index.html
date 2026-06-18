@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Новини Житомира - Житомир Сьогодні</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+      <div class="header-inner">
+        <div class="logo">
+          <span class="logo-accent">Ж</span>итомир<span class="logo-dot">.</span>Сьогодні
+        </div>
+        <nav class="nav">
+          <a href="#">Основна</a>
+          <a href="#">Місто</a>
+          <a href="#">Економіка</a>
+          <a href="#">Культура</a>
+          <a href="#">Спорт</a>
+        </nav>
+      </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-eyebrow">Головна новина</span>
+      <h1 class="hero-title">Житомирська громада отримала 52 млн грн на розбудову інфраструктури</h1>
+      <p class="hero-lead">Кошти спрямують на ремонт доріг, модернізацію шкіл та встановлення нового вуличного освітлення у семи районах міста.</p>
+      <div class="hero-meta">
+        <span class="hero-date">19 червня 2026</span>
+        <span class="hero-category">Місто</span>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <img src="images/hero.jpg" alt="Житомир — вид на місто" class="hero-image" onerror="this.parentElement.classList.add('no-image')" />
+      <div class="hero-image-placeholder">📸</div>
+    </div>
+  </section>
+
+  <!-- NEWS GRID -->
+  <main class="main-content">
+    <div class="section-label">Останні головні новини</div>
+
+    <div class="news-grid">
+
+      <!-- Картка 1 -->
+      <article class="news-card">
+        <div class="card-image-wrap">
+          <img src="images/news1.jpg" alt="Парк Гагаріна" onerror="this.style.display='none'" />
+          <div class="card-image-placeholder">🌳</div>
+          <span class="card-tag">Місто</span>
+        </div>
+        <div class="card-body">
+          <time class="card-date">17 червня 2026</time>
+          <h2 class="card-title">У парку Гагаріна відкрили оновлену зону відпочинку з новими лавками та фонтаном</h2>
+          <p class="card-text">Реконструкція тривала три місяці. Встановлено 40 нових лавок, відремонтовано доріжки та запущено інтерактивний фонтан для дітей.</p>
+          <a href="#" class="card-link">Читати далі →</a>
+        </div>
+      </article>
+
+      <!-- Картка 2 -->
+      <article class="news-card">
+        <div class="card-image-wrap">
+          <img src="images/news2.jpg" alt="Маршрутки Житомира" onerror="this.style.display='none'" />
+          <div class="card-image-placeholder">🚌</div>
+          <span class="card-tag">Транспорт</span>
+        </div>
+        <div class="card-body">
+          <time class="card-date">16 червня 2026</time>
+          <h2 class="card-title">З 1 липня у Житомирі запрацюють три нові автобусні маршрути до спальних районів</h2>
+          <p class="card-text">Нові маршрути з'єднають центр міста з мікрорайонами Богунія, Корбутівка та Лісова. Інтервал руху — кожні 15 хвилин.</p>
+          <a href="#" class="card-link">Читати далі →</a>
+        </div>
+      </article>
+
+      <!-- Картка 3 -->
+      <article class="news-card">
+        <div class="card-image-wrap">
+          <img src="images/news3.jpg" alt="Фестиваль у Житомирі" onerror="this.style.display='none'" />
+          <div class="card-image-placeholder">🎭</div>
+          <span class="card-tag">Культура</span>
+        </div>
+        <div class="card-body">
+          <time class="card-date">15 червня 2026</time>
+          <h2 class="card-title">Фестиваль «Бердичів Арт» зібрав понад 5 000 відвідувачів за перший день</h2>
+          <p class="card-text">На сцені виступили гурти з Житомира, Вінниці та Львова. Організатори обіцяють ще два дні концертів та виставок просто неба.</p>
+          <a href="#" class="card-link">Читати далі →</a>
+        </div>
+      </article>
+
+      <!-- Картка 4 -->
+      <article class="news-card">
+        <div class="card-image-wrap">
+          <img src="images/news4.jpg" alt="Школа у Житомирі" onerror="this.style.display='none'" />
+          <div class="card-image-placeholder">🏫</div>
+          <span class="card-tag">Освіта</span>
+        </div>
+        <div class="card-body">
+          <time class="card-date">14 червня 2026</time>
+          <h2 class="card-title">Шість шкіл Житомирської області отримають нові комп'ютерні класи цього літа</h2>
+          <p class="card-text">Проєкт фінансується за рахунок обласного бюджету та міжнародного гранту. Заняття в оновлених класах розпочнуться з вересня.</p>
+          <a href="#" class="card-link">Читати далі →</a>
+        </div>
+      </article>
+
+      <!-- Картка 5 -->
+      <article class="news-card">
+        <div class="card-image-wrap">
+          <img src="images/news5.jpg" alt="Сонячні панелі" onerror="this.style.display='none'" />
+          <div class="card-image-placeholder">☀️</div>
+          <span class="card-tag">Економіка</span>
+        </div>
+        <div class="card-body">
+          <time class="card-date">13 червня 2026</time>
+          <h2 class="card-title">На Житомирщині запустили найбільшу в регіоні сонячну електростанцію потужністю 12 МВт</h2>
+          <p class="card-text">Станція забезпечить електроенергією близько 8 000 домогосподарств. Інвестиції в проєкт склали понад 300 мільйонів гривень.</p>
+          <a href="#" class="card-link">Читати далі →</a>
+        </div>
+      </article>
+
+      <!-- Картка 6 -->
+      <article class="news-card">
+        <div class="card-image-wrap">
+          <img src="images/news6.jpg" alt="Футбол Житомир" onerror="this.style.display='none'" />
+          <div class="card-image-placeholder">⚽</div>
+          <span class="card-tag">Спорт</span>
+        </div>
+        <div class="card-body">
+          <time class="card-date">12 червня 2026</time>
+          <h2 class="card-title">ФК «Полісся» здобуло перемогу 2:0 та піднялося на третє місце у турнірній таблиці</h2>
+          <p class="card-text">У матчі проти харківського «Металіста» відзначилися Коваленко та Мельник. Наступна гра запланована на 22 червня в Житомирі.</p>
+          <a href="#" class="card-link">Читати далі →</a>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Житомир<span class="logo-dot">.</span>Сьогодні</div>
+      <p class="footer-copy">© 2026 Всі права захищено. Новини Житомирської області.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
