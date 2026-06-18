@@ -1,0 +1,47 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #174fa3;
+  color: #e0e0e0;
+  margin: 0;
+  padding: 20px;
+}
+header h1 {
+  text-align: center;
+  color: #ffffff;
+  border-bottom: 2px solid #ff0000;
+  padding-bottom: 15px;
+  margin-bottom: 30px;
+}
+.news-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.news-card {
+  background-color: #1e1e1e;
+  border-left: 4px solid #ff0000;
+  padding: 20px;
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+.news-card h2 {
+  margin-top: 0;
+  color: #ffffff;
+}
+.news-card p {
+  line-height: 1.6;
+  color: #b3b3b3;
+}
+.date {
+  font-size: 0.85em;
+  color: #888888;
+  display: block;
+  margin-top: 10px;
+}
+
+a {
+  color: #0b386b;
+  text-decoration: none;
+}
