@@ -23,5 +23,20 @@
             <div class="title">Title</div>
         </div>
     </div>
+    <!-- Інтерактивний блок, доданий студентом Фамілярським Д.О. -->
+    <div style="text-align: center; margin: 20px; padding: 15px; background-color: #f0f2f5; border: 2px dashed #ff4757;">
+        <h3>Демонстрація роботи JavaScript</h3>
+        <button id="demoBtn" style="padding: 10px 20px; background-color: #ff4757; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold;">
+            Клікни мене (JS Demo)
+        </button>
+    </div>
+
+    <script>
+        console.log("Демка JS успішно завантажена! Автор змін: Фамілярський Дмитро");
+
+        document.getElementById('demoBtn').addEventListener('click', () => {
+            alert("Привіт від Фамілярського Дмитра! JS-демонстрація працює на 100%!");
+        });
+    </script>
 </body>
 </html>
