@@ -1,0 +1,26 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+.main-header {
+  background-color: #1a237e;
+  color: #fff;
+  text-align: center;
+  padding: 25px 10px;
+  margin-bottom: 30px;
+}
+
+.news-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
