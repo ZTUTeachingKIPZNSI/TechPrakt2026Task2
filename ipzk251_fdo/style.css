@@ -39,6 +39,11 @@ header h1 {
     width: 320px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
     border: 1px solid #334155;
+    transition: transform 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
 }
 
 .news-card img {
@@ -56,6 +61,11 @@ header h1 {
     font-size: 1.3rem;
     margin-top: 0;
     color: #e2e8f0;
+    transition: color 0.3s ease;
+}
+
+.news-card:hover .news-content h2 {
+    color: #38bdf8;
 }
 
 .news-content p {
