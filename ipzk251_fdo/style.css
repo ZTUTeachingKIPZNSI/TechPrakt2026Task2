@@ -21,6 +21,7 @@ header h1 {
     letter-spacing: 2px;
 }
 
+/* News Grid Layout */
 .news-container {
     display: flex;
     flex-wrap: wrap;
@@ -46,6 +47,7 @@ header h1 {
     object-fit: cover;
 }
 
+/* Card Content and Typography */
 .news-content {
     padding: 20px;
 }
