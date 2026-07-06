@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e8f0fe;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #1a73e8;
+}
+
+.news {
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    border: 2px solid #1a73e8;
+    border-radius: 8px;
+}
+
+.news h2 {
+    color: #0b5394;
+}
+
+.news p {
+    color: #333;
+    line-height: 1.5;
+}
