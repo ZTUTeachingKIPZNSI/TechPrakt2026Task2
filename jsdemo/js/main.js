@@ -1,3 +1,5 @@
+// verification comment
+
 let arr = [
     {
         "name": "Petro",
